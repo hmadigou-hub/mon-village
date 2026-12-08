@@ -95,8 +95,10 @@
     .hero-card:after{content:"";position:absolute;width:125px;height:125px;border:24px solid rgba(255,255,255,.09);border-radius:50%;right:-48px;top:-39px}
     .hero-card p{color:rgba(255,255,255,.78);max-width:310px;margin-bottom:18px}.hero-card .primary{width:auto;background:#fff;color:#5c3544;padding:12px 17px}.hero-card .resource-card{color:var(--ink)}.hero-card .eyebrow{color:#f7d6cd}.hero-card .crisis{color:var(--ink)}.hero-card .crisis p{color:var(--ink)}
     .hero-card h3{font-size:28px;line-height:1.15;margin-bottom:10px}
+    .hero-card .text-btn{color:#fff}
     .hero-card .plan-reason{color:rgba(255,255,255,.88);font-size:15px;line-height:1.45;margin:0 0 4px;max-width:320px}
-    .soft-frame{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius-lg);padding:18px;margin-bottom:14px}
+    .soft-frame{background:color-mix(in srgb, var(--gold) 12%, var(--surface));border:1px solid var(--line);border-radius:var(--radius-lg);padding:18px;margin-bottom:14px}
+    .soft-frame-sage{background:color-mix(in srgb, var(--sage) 10%, var(--surface))}
     .soft-frame .section-label{margin-top:0}
     .plan-step{display:flex;align-items:center;gap:10px;margin:20px 2px 10px}
     .plan-step-num{flex:none;width:28px;height:28px;border-radius:50%;background:#f7d6cd;color:#5c3544;font-size:15px;font-weight:800;display:flex;align-items:center;justify-content:center}
@@ -251,14 +253,14 @@
     <h3 style="margin-bottom:10px" data-i18n="needsTitle">What do you need right now?</h3>
     <div id="needList"></div>
     <button class="text-btn" data-go="chat" style="width:100%;margin-top:10px" data-i18n="notSure">Not sure? Talk with Mon Village →</button></div>
-    <button class="home-cta plan-card" data-go="plan"><span class="nicon" aria-hidden="true">▤</span><span><strong data-i18n="planCardT">My care plan</strong><small data-i18n="planCardS">Your village, on one page</small></span><span class="chev" aria-hidden="true">›</span></button>
-    <div class="soft-frame"><div class="section-label"><h3 data-i18n="gentleMoments">Gentle moments</h3><span data-i18n="chooseNeed">Choose what you need</span></div>
+    <div class="soft-frame soft-frame-sage"><div class="section-label"><h3 data-i18n="gentleMoments">Gentle moments</h3><span data-i18n="chooseNeed">Choose what you need</span></div>
     <div class="quick-grid">
       <button class="quick" data-go="session"><span class="icon">◯</span><strong data-i18n="moveTitle">Move with care</strong><small data-i18n="moveSub">10–15 min recovery</small></button>
       <button class="quick" data-go="breathe"><span class="icon">~</span><strong data-i18n="breatheTitle">Breathe with me</strong><small data-i18n="breatheSub">2 min nervous-system pause</small></button>
       <button class="quick" data-go="journal"><span class="icon">⌁</span><strong data-i18n="journalTitle">A quiet page</strong><small data-i18n="journalSub">Guided reflection</small></button>
       <button class="quick" data-go="epds"><span class="icon">+</span><strong data-i18n="epdsTitle">Mood self-screen</strong><small data-i18n="epdsSub">EPDS · about 3 min</small></button><button class="quick" data-go="articles"><span class="icon">❝</span><strong data-i18n="tStoriesTile">Stories</strong><small data-i18n="tStoriesSub">Real stories, checked for accuracy.</small></button>
     </div></div>
+    <button class="home-cta plan-card" data-go="plan"><span class="nicon" aria-hidden="true">▤</span><span><strong data-i18n="planCardT">My care plan</strong><small data-i18n="planCardS">Your village, on one page</small></span><span class="chev" aria-hidden="true">›</span></button>
     <div id="essentialsStrip"></div><div class="notice" style="margin-top:22px" data-i18n="redFlags">Heavy bleeding, chest pain, trouble breathing, severe headache, fever, calf pain/swelling, or thoughts of harm need urgent clinical help—not an app.</div>
   </section>
 
